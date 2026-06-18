@@ -1,8 +1,14 @@
+import Cabecalho from "./Cabecalho"
+import Conteudo from "./Conteudo"
+import Rodape from "./Rodape"
+
 function App() {
 
   return (
     <>
-    <h1>Hello World</h1>
+    <Cabecalho/>
+    <Conteudo/>
+    <Rodape/>  
     </>
   )
 }
